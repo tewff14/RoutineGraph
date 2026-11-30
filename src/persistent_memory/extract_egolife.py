@@ -28,7 +28,11 @@ from routine_graph.models import clock_seconds
 CLOCK = r"^(?:[01]\d|2[0-3]):[0-5]\d:[0-5]\d$"
 # The full system prompt sent with every window; its hash is part of the saved settings, so changing it requires a new output directory.
 EXTRACTION_PROMPT = SYSTEM_PROMPT.replace("(about 30 seconds each, low frame rate, with audio)",
-                                          "(up to two minutes each, sampled video frames, with audio when available)") + (
+                                          "(up to two minutes each, sampled video frames, with audio when available)").replace(
+    '- The subject can do at most two or three activities at the same time, and only when they clearly overlap (e.g. "eating lunch" while "having a conversation with others"). Prefer one main activity.',
+    "- The subject does exactly ONE activity at a time; the day is a single sequence of non-overlapping activities. "
+    "When two things happen together (e.g. eating lunch while talking with others), label the main activity and mention the other in its description. "
+    "Prefer the hands-on task (washing dishes, cooking, eating, working on a laptop) over a conversation that accompanies it.") + (
     "\nThe input video is deliberately sampled. Infer routine-level activities using the audio and visible evidence; do not invent unobserved atomic actions. Each response must preserve EVERY previous ongoing label and start_time in exactly one output list. Use the supplied absolute HH:MM:SS window timestamps, not elapsed video timestamps."
     "\n\n## Re-check every ongoing activity against THIS chunk\n"
     "The ongoing list only says what the subject was doing before this chunk; it is not evidence that they still are. "
@@ -41,6 +45,12 @@ EXTRACTION_PROMPT = SYSTEM_PROMPT.replace("(about 30 seconds each, low frame rat
     "Using a phone, talking with others, getting dressed, washing up, eating and moving between places are activities too. "
     "A change of task is a new activity even in the same room. "
     "Leave on_going_activities empty only if the footage is genuinely unreadable or the subject is doing nothing identifiable."
+    "\n\n## One activity at a time\n"
+    "on_going_activities holds at most ONE activity, and activities never overlap. "
+    "To start a new activity, first end the ongoing one in add_ended_activities with an end_time no later than the new activity's start_time. "
+    "Activities ended in this chunk follow one another in time without overlapping, and the ongoing activity (if any) starts after all of them end. "
+    "A new activity never starts before previous_activity_end_time from the input. "
+    "Brief side actions under about a minute (checking the phone, a short exchange) do not start a new activity; mention them in the description instead."
     "\n\n## Label and description must agree\n"
     "Each description describes the labelled activity itself. Do not describe what the subject did after it ended; that belongs in the next activity.")
 
@@ -58,7 +68,7 @@ class Ended(Ongoing):
 
 class ChunkActivities(BaseModel):
     model_config = ConfigDict(extra="forbid")
-    on_going_activities: list[Ongoing] = Field(max_length=3)
+    on_going_activities: list[Ongoing] = Field(max_length=1)
     add_ended_activities: list[Ended]
 
 
@@ -183,7 +193,11 @@ def preprocess(batch: Batch, directory: Path, fps: float, size: int) -> tuple[Pa
     return video, audio if has_audio else None, end
 
 
-def validate_response(result: ChunkActivities, ongoing: list[dict], start: float, end: float):
+def validate_response(result: ChunkActivities, ongoing: list[dict], start: float, end: float, not_before: float | None = None):
+    """Check one window's response; the day's activities must form one non-overlapping sequence.
+
+    not_before is when the day's last recorded activity ended; new activities cannot start earlier.
+    """
     previous = {(item["label"], item["start_time"]) for item in ongoing}
     seen, carried, dropped = set(), [], []
     for item in [*result.on_going_activities, *result.add_ended_activities]:
@@ -199,6 +213,8 @@ def validate_response(result: ChunkActivities, ongoing: list[dict], start: float
             continue
         if key not in previous and not start - 2 <= activity_start <= math.ceil(end) + 2:
             raise ValueError(f"New activity {item.label!r} starts {item.start_time} outside {clock(start)}–{clock(math.ceil(end))}")
+        if key not in previous and not_before is not None and activity_start < not_before:
+            raise ValueError(f"New activity {item.label!r} starts {item.start_time}, before the previous activity ended at {clock(not_before)}; activities must not overlap")
         if isinstance(item, Ended):
             activity_end = clock_seconds(item.end_time)
             if activity_end > math.ceil(end) + 2 and activity_start <= math.ceil(end) + 2:
@@ -209,12 +225,20 @@ def validate_response(result: ChunkActivities, ongoing: list[dict], start: float
                 raise ValueError(f"Activity {item.label!r} ends {item.end_time} outside {clock(start)}–{clock(math.ceil(end))}, or before {item.start_time}")
     if not previous <= seen:
         raise ValueError(f"The response omitted ongoing activities {sorted(previous - seen)}; preserve each existing label and start_time exactly once")
+    # One linear timeline: sorted by start, each activity ends before the next starts, and only the last one may still be ongoing.
+    timeline = sorted(((clock_seconds(item.start_time), clock_seconds(item.end_time) if isinstance(item, Ended) else math.inf, item)
+                       for item in [*result.add_ended_activities, *result.on_going_activities]), key=lambda entry: entry[:2])
+    for (_, first_end, first), (second_start, _, second) in zip(timeline, timeline[1:]):
+        if second_start < first_end:
+            ends = f"ends {first.end_time}" if isinstance(first, Ended) else "is still ongoing"
+            raise ValueError(f"Activities overlap: {first.label!r} ({first.start_time}) {ends} but {second.label!r} starts {second.start_time}. "
+                             "Only one activity happens at a time: end the earlier activity no later than the next one starts")
     if dropped:
         result.on_going_activities = [item for item in result.on_going_activities if all(item is not other for other in dropped)]
         result.add_ended_activities = [item for item in result.add_ended_activities if all(item is not other for other in dropped)]
     if carried:
-        if len(result.on_going_activities) + len(carried) > 3:
-            raise ValueError(f"Activities ending after {clock(math.ceil(end))} are still ongoing, which would exceed 3 ongoing activities; end the others by the window end")
+        if len(result.on_going_activities) + len(carried) > 1:
+            raise ValueError(f"Activities ending after {clock(math.ceil(end))} are still ongoing, but only one activity can be ongoing; end the others by the window end")
         result.add_ended_activities = [item for item in result.add_ended_activities if all(item is not other for other in carried)]
         result.on_going_activities = [*result.on_going_activities, *(Ongoing(**item.model_dump(exclude={"end_time"})) for item in carried)]
 
@@ -269,10 +293,12 @@ class GemmaExtractor:
         choice = body["choices"][0]
         return choice["message"]["content"], choice.get("finish_reason") == "length", body.get("usage", {})
 
-    def infer(self, batch: Batch, ongoing: list[dict], video: Path, audio: Path | None, end: float) -> tuple[ChunkActivities, dict]:
+    def infer(self, batch: Batch, ongoing: list[dict], video: Path, audio: Path | None, end: float,
+              not_before: float | None = None) -> tuple[ChunkActivities, dict]:
         content = [{"type": "text", "text": json.dumps({"subject": "A1_JAKE", "day": batch.day,
             "timestamp_start": clock(batch.start), "timestamp_end": clock(math.ceil(end)),
-            "ongoing_activities": ongoing, "audio_provided": audio is not None,
+            "ongoing_activities": ongoing, "previous_activity_end_time": None if not_before is None else clock(not_before),
+            "audio_provided": audio is not None,
             "source_starts": [clock(source.start) for source in batch.sources]}, ensure_ascii=False)},
             {"type": "video_url", "video_url": {"url": "data:video/mp4;base64," + base64.b64encode(video.read_bytes()).decode()}}]
         if audio is not None:
@@ -292,7 +318,7 @@ class GemmaExtractor:
                 if reply is None:
                     raise ValueError("Model returned an empty response")
                 result = ChunkActivities.model_validate_json(reply)
-                validate_response(result, ongoing, batch.start, end)
+                validate_response(result, ongoing, batch.start, end, not_before)
                 return result, usage
             except (ValueError, httpx.RequestError, RuntimeError) as error:
                 last_error = error
@@ -426,7 +452,9 @@ class ExtractionRunner:
                     with self.media_slots:
                         video, audio, end = self.media_builder(batch, Path(directory))
                     media_ready = time.monotonic()
-                    result, usage = extractor.infer(batch, ongoing, video, audio, end)
+                    # The day's latest recorded end; new activities start no earlier, so events never overlap across windows.
+                    not_before = max((clock_seconds(item["end_time"]) for item in store.events(day)), default=None)
+                    result, usage = extractor.infer(batch, ongoing, video, audio, end, not_before)
                     usage = {**usage, "pipeline_timing": {"preprocessing_seconds": round(media_ready - started, 3),
                                                         "inference_seconds": round(time.monotonic() - media_ready, 3)}}
                     added = [item.model_dump() for item in result.add_ended_activities]
@@ -545,7 +573,7 @@ def main(argv=None):
                      "fps": args.fps, "size": args.size, "batch_seconds": args.batch_seconds,
                      "audio": {"sample_rate": 16000, "channels": 1, "bitrate": "32k"},
                      "source_manifest_hash": hashlib.sha256(json.dumps([asdict(source) for source in sources], sort_keys=True).encode()).hexdigest(),
-                     "prompt_hash": hashlib.sha256(EXTRACTION_PROMPT.encode()).hexdigest(), "schema": "ChunkActivities-v1",
+                     "prompt_hash": hashlib.sha256(EXTRACTION_PROMPT.encode()).hexdigest(), "schema": "ChunkActivities-v2",
                      **({"thinking_level": args.thinking_level} if args.thinking_level else {})}
     print(json.dumps({"phase": "inventory", "raw_source_clips": len(sources),
                       "batches": {day: len(batches) for day, batches in groups.items()},

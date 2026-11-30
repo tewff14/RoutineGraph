@@ -51,12 +51,19 @@ def contiguous_subsequences(sequence: np.ndarray) -> list[np.ndarray]:
 
 class RoutineCluster:
     def __init__(self, sequences: list[np.ndarray], sequence_ids: list[int], eps: float = 0.5, min_samples: int = 5,
-                 algorithm: str = "auto", leaf_size: int = 30, n_jobs: int | None = None):
+                 algorithm: str = "auto", leaf_size: int = 30, n_jobs: int | None = None,
+                 activity_ids: list[list[int]] | None = None):
+        """activity_ids: the activities in each sequence. Sequences sharing an activity are the same occurrence cut at
+        different lengths, not two occurrences, so they get the maximum distance (2) and never count as neighbours;
+        otherwise DBSCAN density comes from overlapping same-day stretches instead of repeats on different days."""
 
         if len(sequences) != len(sequence_ids):
             raise ValueError(f"Got {len(sequences)} sequences but {len(sequence_ids)} sequence ids")
         if len(set(sequence_ids)) != len(sequence_ids):
             raise ValueError("Sequence IDs must be unique")
+        if activity_ids is not None and len(activity_ids) != len(sequence_ids):
+            raise ValueError(f"Got {len(activity_ids)} activity-id lists but {len(sequence_ids)} sequences")
+        members = [set(ids) for ids in activity_ids] if activity_ids is not None else None
 
         self.sequences = [np.asarray(sequence) for sequence in sequences] #each (n_activities_i, embedding_dim), length can differ
         self.sequence_ids = list(sequence_ids) #unique id of each sequence (same order as sequences)
@@ -79,6 +86,9 @@ class RoutineCluster:
         with tqdm(total=n * (n - 1) // 2, desc="DTW pairs") as progress: #progress counts sequence pairs
             for i in range(n):
                 for j in range(i + 1, n):
+                    if members is not None and not members[i].isdisjoint(members[j]):
+                        self.distance_matrix[i, j] = self.distance_matrix[j, i] = 2.0
+                        continue
                     _, similarity = dynamic_time_warping(self.sequences[i], self.sequences[j])
                     self.distance_matrix[i, j] = self.distance_matrix[j, i] = max(1 - similarity, 0.0) #clip tiny negative float error
                 progress.update(n - i - 1)

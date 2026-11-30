@@ -70,7 +70,8 @@ def main():
         if len(sequences) > k:
             lookup = dict(zip(ids, features))
             matrices = [np.stack([lookup[id_] for id_ in json.loads(sequence[5])]) for sequence in sequences]
-            distances = k_distance(RoutineCluster(matrices, [sequence[0] for sequence in sequences]).distance_matrix, k)
+            distances = k_distance(RoutineCluster(matrices, [sequence[0] for sequence in sequences],
+                                                  activity_ids=[json.loads(sequence[5]) for sequence in sequences]).distance_matrix, k)
             plot_k_distance(distances, k, f"Routine k-distance: {participant}", str(output / "routine_k_distance.png"))
         else:
             print("Skipped routine plot: not enough subsequences for the selected min_samples")

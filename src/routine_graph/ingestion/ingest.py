@@ -222,7 +222,8 @@ class IngestionPipeline:
                 sequence_ids = [sequence[0] for sequence in own_sequences]
                 memberships = {sequence[0]: json.loads(sequence[5]) for sequence in own_sequences}
                 matrices = [np.stack([features[id_] for id_ in memberships[sequence_id]]) for sequence_id in sequence_ids]
-                clusters = RoutineCluster(matrices, sequence_ids, eps=self.routine_eps, min_samples=self.routine_min_samples)
+                clusters = RoutineCluster(matrices, sequence_ids, eps=self.routine_eps, min_samples=self.routine_min_samples,
+                                          activity_ids=[memberships[sequence_id] for sequence_id in sequence_ids])
                 sequence_days = {sequence[0]: sequence[2] for sequence in own_sequences}
                 sequence_lookup = {sequence[0]: sequence for sequence in own_sequences}
                 for members in recurring_clusters(clusters.id_to_cluster, sequence_days, self.min_days):
