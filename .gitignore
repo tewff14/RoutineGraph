@@ -21,9 +21,13 @@ GLOSSARY.md
 #Generated memory and vector indexes
 data/
 
-Routine graph.pdf
+#MLflow local backend store and artifacts
+mlflow.db
+mlruns/
+mlartifacts/
 
-Claude outputs
+#Superseded runs and earlier document revisions, kept locally only
+archive/
 
 paper
 
