@@ -1,0 +1,26 @@
+run,config,max_steps,replicate,channels,follow_edges,overall,Cumulative State Tracking,Temporal Counting,Event Ordering,Event Linking,Spatial Preference,Activity Pattern,answered,limit_reached,forced_answers,unparsed_fallbacks,tool_calls_mean,retrieved_nodes_mean,total_tokens,latency_median_s
+activity_steps05_rep1,activity,5,1,activity,False,40.6,39.0,39.0,63.0,35.0,18.0,36.0,500,473,473,0,4.15,21.32,5442403,16.3
+activity_steps10_rep1,activity,10,1,activity,False,42.8,40.0,34.0,66.0,38.0,28.0,44.0,500,31,31,0,5.51,25.22,8543822,17.85
+activity_steps15_rep1,activity,15,1,activity,False,42.6,40.0,32.0,69.0,38.0,26.0,42.0,500,0,0,0,5.56,25.11,9207646,19.5
+activity_steps20_rep1,activity,20,1,activity,False,43.6,44.0,35.0,70.0,33.0,26.0,46.0,499,0,0,1,5.51,25.09,9065159,27.9
+activity_steps20_rep2,activity,20,2,activity,False,44.0,43.0,33.0,68.0,42.0,28.0,40.0,500,0,0,0,5.5,25.23,8992149,25.55
+full_steps05_rep1,full,5,1,activity habit routine,True,39.4,40.0,36.0,54.0,32.0,16.0,54.0,500,477,477,0,4.08,21.4,6074887,16.7
+full_steps10_rep1,full,10,1,activity habit routine,True,44.0,34.0,39.0,68.0,36.0,32.0,54.0,500,106,106,0,6.02,29.16,10394910,21.45
+full_steps15_rep1,full,15,1,activity habit routine,True,46.0,43.0,34.0,76.0,33.0,30.0,58.0,500,1,1,0,6.06,29.12,11720409,24.5
+full_steps20_rep1,full,20,1,activity habit routine,True,42.2,42.0,33.0,58.0,33.0,30.0,60.0,498,0,0,2,6.09,29.3,11912273,32.85
+full_steps20_rep2,full,20,2,activity habit routine,True,45.0,43.0,37.0,63.0,34.0,40.0,56.0,500,0,0,0,6.1,29.0,11624755,23.9
+habit_steps05_rep1,habit,5,1,activity habit,True,40.0,36.0,41.0,61.0,28.0,14.0,54.0,500,472,472,0,4.07,21.04,5765537,15.5
+habit_steps10_rep1,habit,10,1,activity habit,True,44.8,41.0,40.0,69.0,30.0,32.0,56.0,500,102,102,0,6.07,28.83,10117960,20.1
+habit_steps15_rep1,habit,15,1,activity habit,True,42.4,45.0,32.0,66.0,32.0,24.0,50.0,500,0,0,0,6.1,28.24,11121480,23.9
+habit_steps20_rep1,habit,20,1,activity habit,True,43.2,42.0,37.0,63.0,35.0,24.0,54.0,500,0,0,0,6.14,28.8,11298268,33.75
+habit_steps20_rep2,habit,20,2,activity habit,True,42.4,43.0,35.0,64.0,30.0,26.0,54.0,500,0,0,0,6.11,28.69,11348077,25.5
+next_steps05_rep1,next,5,1,activity,True,38.8,34.0,39.0,59.0,32.0,14.0,46.0,500,478,478,0,3.82,19.98,5216580,17.2
+next_steps10_rep1,next,10,1,activity,True,41.8,37.0,32.0,66.0,34.0,26.0,54.0,500,117,117,0,5.73,27.27,8799648,18.9
+next_steps15_rep1,next,15,1,activity,True,43.6,42.0,36.0,68.0,34.0,24.0,52.0,500,1,1,0,5.79,26.58,9760802,21.4
+next_steps20_rep1,next,20,1,activity,True,43.8,46.0,39.0,60.0,35.0,28.0,50.0,500,0,0,0,5.73,26.86,9530340,31.75
+next_steps20_rep2,next,20,2,activity,True,43.2,43.0,35.0,63.0,35.0,30.0,50.0,499,0,0,1,5.74,26.78,9545947,24.7
+routine_steps05_rep1,routine,5,1,activity routine,True,40.8,35.0,38.0,59.0,35.0,16.0,58.0,500,478,478,0,4.1,21.63,5922527,16.5
+routine_steps10_rep1,routine,10,1,activity routine,True,43.6,37.0,35.0,70.0,35.0,28.0,54.0,500,108,108,0,5.99,28.75,9993270,20.55
+routine_steps15_rep1,routine,15,1,activity routine,True,45.0,43.0,38.0,70.0,35.0,26.0,52.0,500,0,0,0,6.05,28.81,11110082,23.8
+routine_steps20_rep1,routine,20,1,activity routine,True,43.8,45.0,29.0,70.0,34.0,26.0,56.0,500,0,0,0,6.03,29.21,11040812,34.25
+routine_steps20_rep2,routine,20,2,activity routine,True,44.8,42.0,35.0,68.0,40.0,26.0,52.0,500,0,0,0,5.99,28.52,10823699,24.2

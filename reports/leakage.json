@@ -1,0 +1,16 @@
+{
+  "_source": "scripts/audit/leak_audit.py, day1_check.py, label_leak.py over data/egomemreason/ablation_snap",
+  "_measured": "2026-11-25, final: all 25 runs complete",
+  "questions": 12500,
+  "ref_activity": 311456,
+  "ref_habit": 11413,
+  "ref_routine": 7099,
+  "activity_leaks": 0,
+  "profile_leaks": 0,
+  "snapshot_container_flags": 550,
+  "day1_offending_records": 0,
+  "profile_refs_shown": 18512,
+  "profile_text_post_cutoff": 4673,
+  "profile_text_same_day": 4673,
+  "post_cutoff_members": 32626
+}

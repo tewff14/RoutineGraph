@@ -1,0 +1,176 @@
+run,config,max_steps,replicate,category,score
+activity_steps05_rep1,activity,5,1,Cumulative State Tracking,39.0
+activity_steps05_rep1,activity,5,1,Temporal Counting,39.0
+activity_steps05_rep1,activity,5,1,Event Ordering,63.0
+activity_steps05_rep1,activity,5,1,Event Linking,35.0
+activity_steps05_rep1,activity,5,1,Spatial Preference,18.0
+activity_steps05_rep1,activity,5,1,Activity Pattern,36.0
+activity_steps05_rep1,activity,5,1,Overall,40.6
+activity_steps10_rep1,activity,10,1,Cumulative State Tracking,40.0
+activity_steps10_rep1,activity,10,1,Temporal Counting,34.0
+activity_steps10_rep1,activity,10,1,Event Ordering,66.0
+activity_steps10_rep1,activity,10,1,Event Linking,38.0
+activity_steps10_rep1,activity,10,1,Spatial Preference,28.0
+activity_steps10_rep1,activity,10,1,Activity Pattern,44.0
+activity_steps10_rep1,activity,10,1,Overall,42.8
+activity_steps15_rep1,activity,15,1,Cumulative State Tracking,40.0
+activity_steps15_rep1,activity,15,1,Temporal Counting,32.0
+activity_steps15_rep1,activity,15,1,Event Ordering,69.0
+activity_steps15_rep1,activity,15,1,Event Linking,38.0
+activity_steps15_rep1,activity,15,1,Spatial Preference,26.0
+activity_steps15_rep1,activity,15,1,Activity Pattern,42.0
+activity_steps15_rep1,activity,15,1,Overall,42.6
+activity_steps20_rep1,activity,20,1,Cumulative State Tracking,44.0
+activity_steps20_rep1,activity,20,1,Temporal Counting,35.0
+activity_steps20_rep1,activity,20,1,Event Ordering,70.0
+activity_steps20_rep1,activity,20,1,Event Linking,33.0
+activity_steps20_rep1,activity,20,1,Spatial Preference,26.0
+activity_steps20_rep1,activity,20,1,Activity Pattern,46.0
+activity_steps20_rep1,activity,20,1,Overall,43.6
+activity_steps20_rep2,activity,20,2,Cumulative State Tracking,43.0
+activity_steps20_rep2,activity,20,2,Temporal Counting,33.0
+activity_steps20_rep2,activity,20,2,Event Ordering,68.0
+activity_steps20_rep2,activity,20,2,Event Linking,42.0
+activity_steps20_rep2,activity,20,2,Spatial Preference,28.0
+activity_steps20_rep2,activity,20,2,Activity Pattern,40.0
+activity_steps20_rep2,activity,20,2,Overall,44.0
+full_steps05_rep1,full,5,1,Cumulative State Tracking,40.0
+full_steps05_rep1,full,5,1,Temporal Counting,36.0
+full_steps05_rep1,full,5,1,Event Ordering,54.0
+full_steps05_rep1,full,5,1,Event Linking,32.0
+full_steps05_rep1,full,5,1,Spatial Preference,16.0
+full_steps05_rep1,full,5,1,Activity Pattern,54.0
+full_steps05_rep1,full,5,1,Overall,39.4
+full_steps10_rep1,full,10,1,Cumulative State Tracking,34.0
+full_steps10_rep1,full,10,1,Temporal Counting,39.0
+full_steps10_rep1,full,10,1,Event Ordering,68.0
+full_steps10_rep1,full,10,1,Event Linking,36.0
+full_steps10_rep1,full,10,1,Spatial Preference,32.0
+full_steps10_rep1,full,10,1,Activity Pattern,54.0
+full_steps10_rep1,full,10,1,Overall,44.0
+full_steps15_rep1,full,15,1,Cumulative State Tracking,43.0
+full_steps15_rep1,full,15,1,Temporal Counting,34.0
+full_steps15_rep1,full,15,1,Event Ordering,76.0
+full_steps15_rep1,full,15,1,Event Linking,33.0
+full_steps15_rep1,full,15,1,Spatial Preference,30.0
+full_steps15_rep1,full,15,1,Activity Pattern,58.0
+full_steps15_rep1,full,15,1,Overall,46.0
+full_steps20_rep1,full,20,1,Cumulative State Tracking,42.0
+full_steps20_rep1,full,20,1,Temporal Counting,33.0
+full_steps20_rep1,full,20,1,Event Ordering,58.0
+full_steps20_rep1,full,20,1,Event Linking,33.0
+full_steps20_rep1,full,20,1,Spatial Preference,30.0
+full_steps20_rep1,full,20,1,Activity Pattern,60.0
+full_steps20_rep1,full,20,1,Overall,42.2
+full_steps20_rep2,full,20,2,Cumulative State Tracking,43.0
+full_steps20_rep2,full,20,2,Temporal Counting,37.0
+full_steps20_rep2,full,20,2,Event Ordering,63.0
+full_steps20_rep2,full,20,2,Event Linking,34.0
+full_steps20_rep2,full,20,2,Spatial Preference,40.0
+full_steps20_rep2,full,20,2,Activity Pattern,56.0
+full_steps20_rep2,full,20,2,Overall,45.0
+habit_steps05_rep1,habit,5,1,Cumulative State Tracking,36.0
+habit_steps05_rep1,habit,5,1,Temporal Counting,41.0
+habit_steps05_rep1,habit,5,1,Event Ordering,61.0
+habit_steps05_rep1,habit,5,1,Event Linking,28.0
+habit_steps05_rep1,habit,5,1,Spatial Preference,14.0
+habit_steps05_rep1,habit,5,1,Activity Pattern,54.0
+habit_steps05_rep1,habit,5,1,Overall,40.0
+habit_steps10_rep1,habit,10,1,Cumulative State Tracking,41.0
+habit_steps10_rep1,habit,10,1,Temporal Counting,40.0
+habit_steps10_rep1,habit,10,1,Event Ordering,69.0
+habit_steps10_rep1,habit,10,1,Event Linking,30.0
+habit_steps10_rep1,habit,10,1,Spatial Preference,32.0
+habit_steps10_rep1,habit,10,1,Activity Pattern,56.0
+habit_steps10_rep1,habit,10,1,Overall,44.8
+habit_steps15_rep1,habit,15,1,Cumulative State Tracking,45.0
+habit_steps15_rep1,habit,15,1,Temporal Counting,32.0
+habit_steps15_rep1,habit,15,1,Event Ordering,66.0
+habit_steps15_rep1,habit,15,1,Event Linking,32.0
+habit_steps15_rep1,habit,15,1,Spatial Preference,24.0
+habit_steps15_rep1,habit,15,1,Activity Pattern,50.0
+habit_steps15_rep1,habit,15,1,Overall,42.4
+habit_steps20_rep1,habit,20,1,Cumulative State Tracking,42.0
+habit_steps20_rep1,habit,20,1,Temporal Counting,37.0
+habit_steps20_rep1,habit,20,1,Event Ordering,63.0
+habit_steps20_rep1,habit,20,1,Event Linking,35.0
+habit_steps20_rep1,habit,20,1,Spatial Preference,24.0
+habit_steps20_rep1,habit,20,1,Activity Pattern,54.0
+habit_steps20_rep1,habit,20,1,Overall,43.2
+habit_steps20_rep2,habit,20,2,Cumulative State Tracking,43.0
+habit_steps20_rep2,habit,20,2,Temporal Counting,35.0
+habit_steps20_rep2,habit,20,2,Event Ordering,64.0
+habit_steps20_rep2,habit,20,2,Event Linking,30.0
+habit_steps20_rep2,habit,20,2,Spatial Preference,26.0
+habit_steps20_rep2,habit,20,2,Activity Pattern,54.0
+habit_steps20_rep2,habit,20,2,Overall,42.4
+next_steps05_rep1,next,5,1,Cumulative State Tracking,34.0
+next_steps05_rep1,next,5,1,Temporal Counting,39.0
+next_steps05_rep1,next,5,1,Event Ordering,59.0
+next_steps05_rep1,next,5,1,Event Linking,32.0
+next_steps05_rep1,next,5,1,Spatial Preference,14.0
+next_steps05_rep1,next,5,1,Activity Pattern,46.0
+next_steps05_rep1,next,5,1,Overall,38.8
+next_steps10_rep1,next,10,1,Cumulative State Tracking,37.0
+next_steps10_rep1,next,10,1,Temporal Counting,32.0
+next_steps10_rep1,next,10,1,Event Ordering,66.0
+next_steps10_rep1,next,10,1,Event Linking,34.0
+next_steps10_rep1,next,10,1,Spatial Preference,26.0
+next_steps10_rep1,next,10,1,Activity Pattern,54.0
+next_steps10_rep1,next,10,1,Overall,41.8
+next_steps15_rep1,next,15,1,Cumulative State Tracking,42.0
+next_steps15_rep1,next,15,1,Temporal Counting,36.0
+next_steps15_rep1,next,15,1,Event Ordering,68.0
+next_steps15_rep1,next,15,1,Event Linking,34.0
+next_steps15_rep1,next,15,1,Spatial Preference,24.0
+next_steps15_rep1,next,15,1,Activity Pattern,52.0
+next_steps15_rep1,next,15,1,Overall,43.6
+next_steps20_rep1,next,20,1,Cumulative State Tracking,46.0
+next_steps20_rep1,next,20,1,Temporal Counting,39.0
+next_steps20_rep1,next,20,1,Event Ordering,60.0
+next_steps20_rep1,next,20,1,Event Linking,35.0
+next_steps20_rep1,next,20,1,Spatial Preference,28.0
+next_steps20_rep1,next,20,1,Activity Pattern,50.0
+next_steps20_rep1,next,20,1,Overall,43.8
+next_steps20_rep2,next,20,2,Cumulative State Tracking,43.0
+next_steps20_rep2,next,20,2,Temporal Counting,35.0
+next_steps20_rep2,next,20,2,Event Ordering,63.0
+next_steps20_rep2,next,20,2,Event Linking,35.0
+next_steps20_rep2,next,20,2,Spatial Preference,30.0
+next_steps20_rep2,next,20,2,Activity Pattern,50.0
+next_steps20_rep2,next,20,2,Overall,43.2
+routine_steps05_rep1,routine,5,1,Cumulative State Tracking,35.0
+routine_steps05_rep1,routine,5,1,Temporal Counting,38.0
+routine_steps05_rep1,routine,5,1,Event Ordering,59.0
+routine_steps05_rep1,routine,5,1,Event Linking,35.0
+routine_steps05_rep1,routine,5,1,Spatial Preference,16.0
+routine_steps05_rep1,routine,5,1,Activity Pattern,58.0
+routine_steps05_rep1,routine,5,1,Overall,40.8
+routine_steps10_rep1,routine,10,1,Cumulative State Tracking,37.0
+routine_steps10_rep1,routine,10,1,Temporal Counting,35.0
+routine_steps10_rep1,routine,10,1,Event Ordering,70.0
+routine_steps10_rep1,routine,10,1,Event Linking,35.0
+routine_steps10_rep1,routine,10,1,Spatial Preference,28.0
+routine_steps10_rep1,routine,10,1,Activity Pattern,54.0
+routine_steps10_rep1,routine,10,1,Overall,43.6
+routine_steps15_rep1,routine,15,1,Cumulative State Tracking,43.0
+routine_steps15_rep1,routine,15,1,Temporal Counting,38.0
+routine_steps15_rep1,routine,15,1,Event Ordering,70.0
+routine_steps15_rep1,routine,15,1,Event Linking,35.0
+routine_steps15_rep1,routine,15,1,Spatial Preference,26.0
+routine_steps15_rep1,routine,15,1,Activity Pattern,52.0
+routine_steps15_rep1,routine,15,1,Overall,45.0
+routine_steps20_rep1,routine,20,1,Cumulative State Tracking,45.0
+routine_steps20_rep1,routine,20,1,Temporal Counting,29.0
+routine_steps20_rep1,routine,20,1,Event Ordering,70.0
+routine_steps20_rep1,routine,20,1,Event Linking,34.0
+routine_steps20_rep1,routine,20,1,Spatial Preference,26.0
+routine_steps20_rep1,routine,20,1,Activity Pattern,56.0
+routine_steps20_rep1,routine,20,1,Overall,43.8
+routine_steps20_rep2,routine,20,2,Cumulative State Tracking,42.0
+routine_steps20_rep2,routine,20,2,Temporal Counting,35.0
+routine_steps20_rep2,routine,20,2,Event Ordering,68.0
+routine_steps20_rep2,routine,20,2,Event Linking,40.0
+routine_steps20_rep2,routine,20,2,Spatial Preference,26.0
+routine_steps20_rep2,routine,20,2,Activity Pattern,52.0
+routine_steps20_rep2,routine,20,2,Overall,44.8

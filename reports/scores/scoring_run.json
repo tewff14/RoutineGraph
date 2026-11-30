@@ -1,0 +1,10 @@
+{
+  "scored_utc": "2026-11-26T06:34:43Z",
+  "space": "Ted412/EgoMemReason",
+  "endpoint": "/score_only",
+  "runs_scored": 25,
+  "annotations_md5": "a6658370a44e20634c8bdb990a2e8949",
+  "published": false,
+  "note": "Scores obtained from the Space's private scoring endpoint. Nothing was persisted there and no leaderboard row was created; public listing requires emailing the maintainer separately.",
+  "failures": []
+}

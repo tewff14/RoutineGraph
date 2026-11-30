@@ -1,0 +1,2029 @@
+{
+  "runs": {
+    "activity_steps05_rep1": {
+      "ablation": "activity",
+      "channels": [
+        "activity"
+      ],
+      "follow": false,
+      "max_steps": 5,
+      "repeat": 1,
+      "questions": 500,
+      "answered": 500,
+      "answer_rate": 1.0,
+      "limit_reached": 473,
+      "forced": 473,
+      "unparsed": 0,
+      "lat_mean": 24.62,
+      "lat_median": 16.3,
+      "lat_max": 178.2,
+      "tools": 4.15,
+      "nodes": 21.32,
+      "in_tok_q": 9468,
+      "out_tok_q": 1417,
+      "in_tok": 4733773,
+      "out_tok": 708630,
+      "cached": 1754624,
+      "total_tok": 5442403,
+      "wall": 2174.82,
+      "cpu": 1947.55,
+      "rss": 1320.6,
+      "first_tool": {
+        "search_activities": 500
+      },
+      "answer_dist": {
+        "A": 93,
+        "B": 79,
+        "C": 85,
+        "D": 74,
+        "E": 70,
+        "F": 57,
+        "G": 12,
+        "H": 11,
+        "I": 10,
+        "J": 9
+      },
+      "null_answers": 0,
+      "error_answers": 0,
+      "has_gold": false
+    },
+    "activity_steps10_rep1": {
+      "ablation": "activity",
+      "channels": [
+        "activity"
+      ],
+      "follow": false,
+      "max_steps": 10,
+      "repeat": 1,
+      "questions": 500,
+      "answered": 500,
+      "answer_rate": 1.0,
+      "limit_reached": 31,
+      "forced": 31,
+      "unparsed": 0,
+      "lat_mean": 21.16,
+      "lat_median": 17.85,
+      "lat_max": 82.4,
+      "tools": 5.51,
+      "nodes": 25.22,
+      "in_tok_q": 15754,
+      "out_tok_q": 1333,
+      "in_tok": 7877207,
+      "out_tok": 666615,
+      "cached": 4224512,
+      "total_tok": 8543822,
+      "wall": 1798.42,
+      "cpu": 2615.19,
+      "rss": 1321.2,
+      "first_tool": {
+        "search_activities": 500
+      },
+      "answer_dist": {
+        "A": 94,
+        "B": 79,
+        "C": 78,
+        "D": 74,
+        "E": 69,
+        "F": 59,
+        "G": 12,
+        "H": 16,
+        "I": 10,
+        "J": 9
+      },
+      "null_answers": 0,
+      "error_answers": 0,
+      "has_gold": false
+    },
+    "activity_steps15_rep1": {
+      "ablation": "activity",
+      "channels": [
+        "activity"
+      ],
+      "follow": false,
+      "max_steps": 15,
+      "repeat": 1,
+      "questions": 500,
+      "answered": 500,
+      "answer_rate": 1.0,
+      "limit_reached": 0,
+      "forced": 0,
+      "unparsed": 0,
+      "lat_mean": 23.74,
+      "lat_median": 19.5,
+      "lat_max": 143.4,
+      "tools": 5.56,
+      "nodes": 25.11,
+      "in_tok_q": 17021,
+      "out_tok_q": 1395,
+      "in_tok": 8510253,
+      "out_tok": 697393,
+      "cached": 4794624,
+      "total_tok": 9207646,
+      "wall": 2018.28,
+      "cpu": 2721.08,
+      "rss": 1320.3,
+      "first_tool": {
+        "search_activities": 500
+      },
+      "answer_dist": {
+        "A": 94,
+        "B": 62,
+        "C": 85,
+        "D": 83,
+        "E": 75,
+        "F": 58,
+        "G": 11,
+        "H": 12,
+        "I": 11,
+        "J": 9
+      },
+      "null_answers": 0,
+      "error_answers": 0,
+      "has_gold": false
+    },
+    "activity_steps20_rep1": {
+      "ablation": "activity",
+      "channels": [
+        "activity"
+      ],
+      "follow": false,
+      "max_steps": 20,
+      "repeat": 1,
+      "questions": 500,
+      "answered": 499,
+      "answer_rate": 0.998,
+      "limit_reached": 0,
+      "forced": 0,
+      "unparsed": 1,
+      "lat_mean": 39.83,
+      "lat_median": 27.9,
+      "lat_max": 888.7,
+      "tools": 5.51,
+      "nodes": 25.09,
+      "in_tok_q": 16807,
+      "out_tok_q": 1323,
+      "in_tok": 8403670,
+      "out_tok": 661489,
+      "cached": 4732416,
+      "total_tok": 9065159,
+      "wall": 3786.64,
+      "cpu": 2703.14,
+      "rss": 1319.1,
+      "first_tool": {
+        "none": 1,
+        "search_activities": 499
+      },
+      "answer_dist": {
+        "A": 89,
+        "B": 67,
+        "C": 87,
+        "D": 81,
+        "E": 73,
+        "F": 53,
+        "G": 14,
+        "H": 16,
+        "I": 9,
+        "J": 10,
+        "None": 1
+      },
+      "null_answers": 1,
+      "error_answers": 1,
+      "has_gold": false
+    },
+    "activity_steps20_rep2": {
+      "ablation": "activity",
+      "channels": [
+        "activity"
+      ],
+      "follow": false,
+      "max_steps": 20,
+      "repeat": 2,
+      "questions": 500,
+      "answered": 500,
+      "answer_rate": 1.0,
+      "limit_reached": 0,
+      "forced": 0,
+      "unparsed": 0,
+      "lat_mean": 30.55,
+      "lat_median": 25.55,
+      "lat_max": 484.1,
+      "tools": 5.5,
+      "nodes": 25.23,
+      "in_tok_q": 16666,
+      "out_tok_q": 1318,
+      "in_tok": 8333029,
+      "out_tok": 659120,
+      "cached": 4667904,
+      "total_tok": 8992149,
+      "wall": 2728.87,
+      "cpu": 2828.91,
+      "rss": 1321.0,
+      "first_tool": {
+        "search_activities": 500
+      },
+      "answer_dist": {
+        "A": 91,
+        "B": 70,
+        "C": 77,
+        "D": 85,
+        "E": 75,
+        "F": 58,
+        "G": 12,
+        "H": 15,
+        "I": 9,
+        "J": 8
+      },
+      "null_answers": 0,
+      "error_answers": 0,
+      "has_gold": false
+    },
+    "full_steps05_rep1": {
+      "ablation": "full",
+      "channels": [
+        "activity",
+        "habit",
+        "routine"
+      ],
+      "follow": true,
+      "max_steps": 5,
+      "repeat": 1,
+      "questions": 500,
+      "answered": 500,
+      "answer_rate": 1.0,
+      "limit_reached": 477,
+      "forced": 477,
+      "unparsed": 0,
+      "lat_mean": 26.56,
+      "lat_median": 16.7,
+      "lat_max": 264.3,
+      "tools": 4.08,
+      "nodes": 21.4,
+      "in_tok_q": 10656,
+      "out_tok_q": 1494,
+      "in_tok": 5327945,
+      "out_tok": 746942,
+      "cached": 2528512,
+      "total_tok": 6074887,
+      "wall": 2253.02,
+      "cpu": 1797.55,
+      "rss": 1320.7,
+      "first_tool": {
+        "search_activities": 390,
+        "search_habits": 85,
+        "search_routines": 25
+      },
+      "answer_dist": {
+        "A": 88,
+        "B": 82,
+        "C": 93,
+        "D": 73,
+        "E": 70,
+        "F": 53,
+        "G": 9,
+        "H": 13,
+        "I": 10,
+        "J": 9
+      },
+      "null_answers": 0,
+      "error_answers": 0,
+      "has_gold": false
+    },
+    "full_steps10_rep1": {
+      "ablation": "full",
+      "channels": [
+        "activity",
+        "habit",
+        "routine"
+      ],
+      "follow": true,
+      "max_steps": 10,
+      "repeat": 1,
+      "questions": 500,
+      "answered": 500,
+      "answer_rate": 1.0,
+      "limit_reached": 106,
+      "forced": 106,
+      "unparsed": 0,
+      "lat_mean": 25.1,
+      "lat_median": 21.45,
+      "lat_max": 115.9,
+      "tools": 6.02,
+      "nodes": 29.16,
+      "in_tok_q": 19189,
+      "out_tok_q": 1601,
+      "in_tok": 9594553,
+      "out_tok": 800357,
+      "cached": 5999872,
+      "total_tok": 10394910,
+      "wall": 1309.54,
+      "cpu": 1301.59,
+      "rss": 1325.7,
+      "first_tool": {
+        "search_activities": 389,
+        "search_habits": 85,
+        "search_routines": 26
+      },
+      "answer_dist": {
+        "A": 88,
+        "B": 73,
+        "C": 79,
+        "D": 87,
+        "E": 69,
+        "F": 58,
+        "G": 13,
+        "H": 14,
+        "I": 10,
+        "J": 9
+      },
+      "null_answers": 0,
+      "error_answers": 0,
+      "has_gold": false
+    },
+    "full_steps15_rep1": {
+      "ablation": "full",
+      "channels": [
+        "activity",
+        "habit",
+        "routine"
+      ],
+      "follow": true,
+      "max_steps": 15,
+      "repeat": 1,
+      "questions": 500,
+      "answered": 500,
+      "answer_rate": 1.0,
+      "limit_reached": 1,
+      "forced": 1,
+      "unparsed": 0,
+      "lat_mean": 29.53,
+      "lat_median": 24.5,
+      "lat_max": 317.8,
+      "tools": 6.06,
+      "nodes": 29.12,
+      "in_tok_q": 21775,
+      "out_tok_q": 1666,
+      "in_tok": 10887295,
+      "out_tok": 833114,
+      "cached": 7194368,
+      "total_tok": 11720409,
+      "wall": 2708.77,
+      "cpu": 2363.36,
+      "rss": 1329.9,
+      "first_tool": {
+        "search_activities": 389,
+        "search_habits": 85,
+        "search_routines": 26
+      },
+      "answer_dist": {
+        "A": 88,
+        "B": 71,
+        "C": 76,
+        "D": 80,
+        "E": 75,
+        "F": 61,
+        "G": 12,
+        "H": 18,
+        "I": 9,
+        "J": 10
+      },
+      "null_answers": 0,
+      "error_answers": 0,
+      "has_gold": false
+    },
+    "full_steps20_rep1": {
+      "ablation": "full",
+      "channels": [
+        "activity",
+        "habit",
+        "routine"
+      ],
+      "follow": true,
+      "max_steps": 20,
+      "repeat": 1,
+      "questions": 500,
+      "answered": 498,
+      "answer_rate": 0.996,
+      "limit_reached": 0,
+      "forced": 0,
+      "unparsed": 2,
+      "lat_mean": 48.62,
+      "lat_median": 32.85,
+      "lat_max": 953.4,
+      "tools": 6.09,
+      "nodes": 29.3,
+      "in_tok_q": 22177,
+      "out_tok_q": 1648,
+      "in_tok": 11088482,
+      "out_tok": 823791,
+      "cached": 7364864,
+      "total_tok": 11912273,
+      "wall": 4686.1,
+      "cpu": 2662.84,
+      "rss": 1328.1,
+      "first_tool": {
+        "none": 2,
+        "search_activities": 388,
+        "search_habits": 86,
+        "search_routines": 24
+      },
+      "answer_dist": {
+        "A": 84,
+        "B": 69,
+        "C": 73,
+        "D": 86,
+        "E": 76,
+        "F": 67,
+        "G": 13,
+        "H": 10,
+        "I": 11,
+        "J": 9,
+        "None": 2
+      },
+      "null_answers": 2,
+      "error_answers": 2,
+      "has_gold": false
+    },
+    "full_steps20_rep2": {
+      "ablation": "full",
+      "channels": [
+        "activity",
+        "habit",
+        "routine"
+      ],
+      "follow": true,
+      "max_steps": 20,
+      "repeat": 2,
+      "questions": 500,
+      "answered": 500,
+      "answer_rate": 1.0,
+      "limit_reached": 0,
+      "forced": 0,
+      "unparsed": 0,
+      "lat_mean": 28.5,
+      "lat_median": 23.9,
+      "lat_max": 233.9,
+      "tools": 6.1,
+      "nodes": 29.0,
+      "in_tok_q": 21553,
+      "out_tok_q": 1696,
+      "in_tok": 10776514,
+      "out_tok": 848241,
+      "cached": 7118080,
+      "total_tok": 11624755,
+      "wall": 0.0,
+      "cpu": 0.03,
+      "rss": 104.3,
+      "first_tool": {
+        "search_activities": 392,
+        "search_habits": 84,
+        "search_routines": 24
+      },
+      "answer_dist": {
+        "A": 83,
+        "B": 77,
+        "C": 74,
+        "D": 91,
+        "E": 70,
+        "F": 61,
+        "G": 14,
+        "H": 12,
+        "I": 10,
+        "J": 8
+      },
+      "null_answers": 0,
+      "error_answers": 0,
+      "has_gold": false
+    },
+    "habit_steps05_rep1": {
+      "ablation": "habit",
+      "channels": [
+        "activity",
+        "habit"
+      ],
+      "follow": true,
+      "max_steps": 5,
+      "repeat": 1,
+      "questions": 500,
+      "answered": 500,
+      "answer_rate": 1.0,
+      "limit_reached": 472,
+      "forced": 472,
+      "unparsed": 0,
+      "lat_mean": 24.6,
+      "lat_median": 15.5,
+      "lat_max": 310.0,
+      "tools": 4.07,
+      "nodes": 21.04,
+      "in_tok_q": 10068,
+      "out_tok_q": 1463,
+      "in_tok": 5034117,
+      "out_tok": 731420,
+      "cached": 2293504,
+      "total_tok": 5765537,
+      "wall": 2118.07,
+      "cpu": 1772.03,
+      "rss": 1324.2,
+      "first_tool": {
+        "search_activities": 426,
+        "search_habits": 74
+      },
+      "answer_dist": {
+        "A": 93,
+        "B": 83,
+        "C": 83,
+        "D": 74,
+        "E": 64,
+        "F": 59,
+        "G": 14,
+        "H": 13,
+        "I": 7,
+        "J": 10
+      },
+      "null_answers": 0,
+      "error_answers": 0,
+      "has_gold": false
+    },
+    "habit_steps10_rep1": {
+      "ablation": "habit",
+      "channels": [
+        "activity",
+        "habit"
+      ],
+      "follow": true,
+      "max_steps": 10,
+      "repeat": 1,
+      "questions": 500,
+      "answered": 500,
+      "answer_rate": 1.0,
+      "limit_reached": 102,
+      "forced": 102,
+      "unparsed": 0,
+      "lat_mean": 24.73,
+      "lat_median": 20.1,
+      "lat_max": 139.1,
+      "tools": 6.07,
+      "nodes": 28.83,
+      "in_tok_q": 18593,
+      "out_tok_q": 1643,
+      "in_tok": 9296444,
+      "out_tok": 821516,
+      "cached": 5734656,
+      "total_tok": 10117960,
+      "wall": 2155.92,
+      "cpu": 2337.95,
+      "rss": 1325.5,
+      "first_tool": {
+        "search_activities": 421,
+        "search_habits": 79
+      },
+      "answer_dist": {
+        "A": 91,
+        "B": 74,
+        "C": 83,
+        "D": 72,
+        "E": 76,
+        "F": 67,
+        "G": 9,
+        "H": 12,
+        "I": 8,
+        "J": 8
+      },
+      "null_answers": 0,
+      "error_answers": 0,
+      "has_gold": false
+    },
+    "habit_steps15_rep1": {
+      "ablation": "habit",
+      "channels": [
+        "activity",
+        "habit"
+      ],
+      "follow": true,
+      "max_steps": 15,
+      "repeat": 1,
+      "questions": 500,
+      "answered": 500,
+      "answer_rate": 1.0,
+      "limit_reached": 0,
+      "forced": 0,
+      "unparsed": 0,
+      "lat_mean": 28.39,
+      "lat_median": 23.9,
+      "lat_max": 133.0,
+      "tools": 6.1,
+      "nodes": 28.24,
+      "in_tok_q": 20593,
+      "out_tok_q": 1650,
+      "in_tok": 10296366,
+      "out_tok": 825114,
+      "cached": 6686720,
+      "total_tok": 11121480,
+      "wall": 2402.82,
+      "cpu": 2433.86,
+      "rss": 1326.1,
+      "first_tool": {
+        "search_activities": 421,
+        "search_habits": 79
+      },
+      "answer_dist": {
+        "A": 80,
+        "B": 69,
+        "C": 85,
+        "D": 84,
+        "E": 81,
+        "F": 54,
+        "G": 13,
+        "H": 14,
+        "I": 9,
+        "J": 11
+      },
+      "null_answers": 0,
+      "error_answers": 0,
+      "has_gold": false
+    },
+    "habit_steps20_rep1": {
+      "ablation": "habit",
+      "channels": [
+        "activity",
+        "habit"
+      ],
+      "follow": true,
+      "max_steps": 20,
+      "repeat": 1,
+      "questions": 500,
+      "answered": 500,
+      "answer_rate": 1.0,
+      "limit_reached": 0,
+      "forced": 0,
+      "unparsed": 0,
+      "lat_mean": 45.2,
+      "lat_median": 33.75,
+      "lat_max": 432.6,
+      "tools": 6.14,
+      "nodes": 28.8,
+      "in_tok_q": 21032,
+      "out_tok_q": 1564,
+      "in_tok": 10516045,
+      "out_tok": 782223,
+      "cached": 6893824,
+      "total_tok": 11298268,
+      "wall": 4038.19,
+      "cpu": 2569.25,
+      "rss": 1323.8,
+      "first_tool": {
+        "search_activities": 424,
+        "search_habits": 76
+      },
+      "answer_dist": {
+        "A": 86,
+        "B": 72,
+        "C": 71,
+        "D": 84,
+        "E": 74,
+        "F": 66,
+        "G": 12,
+        "H": 15,
+        "I": 11,
+        "J": 9
+      },
+      "null_answers": 0,
+      "error_answers": 0,
+      "has_gold": false
+    },
+    "habit_steps20_rep2": {
+      "ablation": "habit",
+      "channels": [
+        "activity",
+        "habit"
+      ],
+      "follow": true,
+      "max_steps": 20,
+      "repeat": 2,
+      "questions": 500,
+      "answered": 500,
+      "answer_rate": 1.0,
+      "limit_reached": 0,
+      "forced": 0,
+      "unparsed": 0,
+      "lat_mean": 30.74,
+      "lat_median": 25.5,
+      "lat_max": 294.7,
+      "tools": 6.11,
+      "nodes": 28.69,
+      "in_tok_q": 21026,
+      "out_tok_q": 1670,
+      "in_tok": 10513043,
+      "out_tok": 835034,
+      "cached": 6910720,
+      "total_tok": 11348077,
+      "wall": 2728.31,
+      "cpu": 2157.55,
+      "rss": 1327.6,
+      "first_tool": {
+        "search_activities": 420,
+        "search_habits": 80
+      },
+      "answer_dist": {
+        "A": 78,
+        "B": 62,
+        "C": 77,
+        "D": 88,
+        "E": 78,
+        "F": 71,
+        "G": 10,
+        "H": 14,
+        "I": 12,
+        "J": 10
+      },
+      "null_answers": 0,
+      "error_answers": 0,
+      "has_gold": false
+    },
+    "next_steps05_rep1": {
+      "ablation": "next",
+      "channels": [
+        "activity"
+      ],
+      "follow": true,
+      "max_steps": 5,
+      "repeat": 1,
+      "questions": 500,
+      "answered": 500,
+      "answer_rate": 1.0,
+      "limit_reached": 478,
+      "forced": 478,
+      "unparsed": 0,
+      "lat_mean": 25.78,
+      "lat_median": 17.2,
+      "lat_max": 181.8,
+      "tools": 3.82,
+      "nodes": 19.98,
+      "in_tok_q": 9017,
+      "out_tok_q": 1416,
+      "in_tok": 4508652,
+      "out_tok": 707928,
+      "cached": 1964800,
+      "total_tok": 5216580,
+      "wall": 2192.72,
+      "cpu": 1692.77,
+      "rss": 1318.5,
+      "first_tool": {
+        "search_activities": 500
+      },
+      "answer_dist": {
+        "A": 96,
+        "B": 79,
+        "C": 87,
+        "D": 77,
+        "E": 64,
+        "F": 55,
+        "G": 10,
+        "H": 13,
+        "I": 10,
+        "J": 9
+      },
+      "null_answers": 0,
+      "error_answers": 0,
+      "has_gold": false
+    },
+    "next_steps10_rep1": {
+      "ablation": "next",
+      "channels": [
+        "activity"
+      ],
+      "follow": true,
+      "max_steps": 10,
+      "repeat": 1,
+      "questions": 500,
+      "answered": 500,
+      "answer_rate": 1.0,
+      "limit_reached": 117,
+      "forced": 117,
+      "unparsed": 0,
+      "lat_mean": 22.65,
+      "lat_median": 18.9,
+      "lat_max": 121.7,
+      "tools": 5.73,
+      "nodes": 27.27,
+      "in_tok_q": 16118,
+      "out_tok_q": 1482,
+      "in_tok": 8058834,
+      "out_tok": 740814,
+      "cached": 4829952,
+      "total_tok": 8799648,
+      "wall": 1910.03,
+      "cpu": 2178.36,
+      "rss": 1325.4,
+      "first_tool": {
+        "search_activities": 500
+      },
+      "answer_dist": {
+        "A": 79,
+        "B": 74,
+        "C": 92,
+        "D": 87,
+        "E": 63,
+        "F": 60,
+        "G": 13,
+        "H": 14,
+        "I": 9,
+        "J": 9
+      },
+      "null_answers": 0,
+      "error_answers": 0,
+      "has_gold": false
+    },
+    "next_steps15_rep1": {
+      "ablation": "next",
+      "channels": [
+        "activity"
+      ],
+      "follow": true,
+      "max_steps": 15,
+      "repeat": 1,
+      "questions": 500,
+      "answered": 500,
+      "answer_rate": 1.0,
+      "limit_reached": 1,
+      "forced": 1,
+      "unparsed": 0,
+      "lat_mean": 26.22,
+      "lat_median": 21.4,
+      "lat_max": 261.8,
+      "tools": 5.79,
+      "nodes": 26.58,
+      "in_tok_q": 17975,
+      "out_tok_q": 1547,
+      "in_tok": 8987271,
+      "out_tok": 773531,
+      "cached": 5718784,
+      "total_tok": 9760802,
+      "wall": 2271.1,
+      "cpu": 2264.36,
+      "rss": 1325.3,
+      "first_tool": {
+        "search_activities": 500
+      },
+      "answer_dist": {
+        "A": 90,
+        "B": 74,
+        "C": 82,
+        "D": 78,
+        "E": 74,
+        "F": 59,
+        "G": 11,
+        "H": 13,
+        "I": 10,
+        "J": 9
+      },
+      "null_answers": 0,
+      "error_answers": 0,
+      "has_gold": false
+    },
+    "next_steps20_rep1": {
+      "ablation": "next",
+      "channels": [
+        "activity"
+      ],
+      "follow": true,
+      "max_steps": 20,
+      "repeat": 1,
+      "questions": 500,
+      "answered": 500,
+      "answer_rate": 1.0,
+      "limit_reached": 0,
+      "forced": 0,
+      "unparsed": 0,
+      "lat_mean": 42.03,
+      "lat_median": 31.75,
+      "lat_max": 337.2,
+      "tools": 5.73,
+      "nodes": 26.86,
+      "in_tok_q": 17618,
+      "out_tok_q": 1443,
+      "in_tok": 8808873,
+      "out_tok": 721467,
+      "cached": 5593600,
+      "total_tok": 9530340,
+      "wall": 3605.51,
+      "cpu": 2280.3,
+      "rss": 1323.5,
+      "first_tool": {
+        "search_activities": 500
+      },
+      "answer_dist": {
+        "A": 83,
+        "B": 74,
+        "C": 82,
+        "D": 87,
+        "E": 76,
+        "F": 55,
+        "G": 9,
+        "H": 13,
+        "I": 10,
+        "J": 11
+      },
+      "null_answers": 0,
+      "error_answers": 0,
+      "has_gold": false
+    },
+    "next_steps20_rep2": {
+      "ablation": "next",
+      "channels": [
+        "activity"
+      ],
+      "follow": true,
+      "max_steps": 20,
+      "repeat": 2,
+      "questions": 500,
+      "answered": 499,
+      "answer_rate": 0.998,
+      "limit_reached": 0,
+      "forced": 0,
+      "unparsed": 1,
+      "lat_mean": 30.51,
+      "lat_median": 24.7,
+      "lat_max": 690.7,
+      "tools": 5.74,
+      "nodes": 26.78,
+      "in_tok_q": 17592,
+      "out_tok_q": 1500,
+      "in_tok": 8795894,
+      "out_tok": 750053,
+      "cached": 5534720,
+      "total_tok": 9545947,
+      "wall": 2875.65,
+      "cpu": 2196.89,
+      "rss": 1325.9,
+      "first_tool": {
+        "none": 1,
+        "search_activities": 499
+      },
+      "answer_dist": {
+        "A": 88,
+        "B": 69,
+        "C": 84,
+        "D": 79,
+        "E": 70,
+        "F": 63,
+        "G": 15,
+        "H": 10,
+        "I": 11,
+        "J": 10,
+        "None": 1
+      },
+      "null_answers": 1,
+      "error_answers": 1,
+      "has_gold": false
+    },
+    "routine_steps05_rep1": {
+      "ablation": "routine",
+      "channels": [
+        "activity",
+        "routine"
+      ],
+      "follow": true,
+      "max_steps": 5,
+      "repeat": 1,
+      "questions": 500,
+      "answered": 500,
+      "answer_rate": 1.0,
+      "limit_reached": 478,
+      "forced": 478,
+      "unparsed": 0,
+      "lat_mean": 25.65,
+      "lat_median": 16.5,
+      "lat_max": 246.3,
+      "tools": 4.1,
+      "nodes": 21.63,
+      "in_tok_q": 10319,
+      "out_tok_q": 1526,
+      "in_tok": 5159385,
+      "out_tok": 763142,
+      "cached": 2378240,
+      "total_tok": 5922527,
+      "wall": 2218.5,
+      "cpu": 1801.33,
+      "rss": 1321.4,
+      "first_tool": {
+        "search_activities": 477,
+        "search_routines": 23
+      },
+      "answer_dist": {
+        "A": 91,
+        "B": 77,
+        "C": 79,
+        "D": 79,
+        "E": 65,
+        "F": 61,
+        "G": 13,
+        "H": 15,
+        "I": 11,
+        "J": 9
+      },
+      "null_answers": 0,
+      "error_answers": 0,
+      "has_gold": false
+    },
+    "routine_steps10_rep1": {
+      "ablation": "routine",
+      "channels": [
+        "activity",
+        "routine"
+      ],
+      "follow": true,
+      "max_steps": 10,
+      "repeat": 1,
+      "questions": 500,
+      "answered": 500,
+      "answer_rate": 1.0,
+      "limit_reached": 108,
+      "forced": 108,
+      "unparsed": 0,
+      "lat_mean": 24.63,
+      "lat_median": 20.55,
+      "lat_max": 146.1,
+      "tools": 5.99,
+      "nodes": 28.75,
+      "in_tok_q": 18377,
+      "out_tok_q": 1610,
+      "in_tok": 9188513,
+      "out_tok": 804757,
+      "cached": 5690880,
+      "total_tok": 9993270,
+      "wall": 2077.53,
+      "cpu": 2349.11,
+      "rss": 1330.2,
+      "first_tool": {
+        "search_activities": 474,
+        "search_routines": 26
+      },
+      "answer_dist": {
+        "A": 89,
+        "B": 74,
+        "C": 80,
+        "D": 84,
+        "E": 74,
+        "F": 54,
+        "G": 12,
+        "H": 14,
+        "I": 11,
+        "J": 8
+      },
+      "null_answers": 0,
+      "error_answers": 0,
+      "has_gold": false
+    },
+    "routine_steps15_rep1": {
+      "ablation": "routine",
+      "channels": [
+        "activity",
+        "routine"
+      ],
+      "follow": true,
+      "max_steps": 15,
+      "repeat": 1,
+      "questions": 500,
+      "answered": 500,
+      "answer_rate": 1.0,
+      "limit_reached": 0,
+      "forced": 0,
+      "unparsed": 0,
+      "lat_mean": 28.53,
+      "lat_median": 23.8,
+      "lat_max": 149.2,
+      "tools": 6.05,
+      "nodes": 28.81,
+      "in_tok_q": 20574,
+      "out_tok_q": 1646,
+      "in_tok": 10286992,
+      "out_tok": 823090,
+      "cached": 6702592,
+      "total_tok": 11110082,
+      "wall": 1745.82,
+      "cpu": 1616.06,
+      "rss": 1328.5,
+      "first_tool": {
+        "follow_activities": 1,
+        "search_activities": 473,
+        "search_routines": 26
+      },
+      "answer_dist": {
+        "A": 86,
+        "B": 79,
+        "C": 81,
+        "D": 86,
+        "E": 71,
+        "F": 56,
+        "G": 7,
+        "H": 14,
+        "I": 11,
+        "J": 9
+      },
+      "null_answers": 0,
+      "error_answers": 0,
+      "has_gold": false
+    },
+    "routine_steps20_rep1": {
+      "ablation": "routine",
+      "channels": [
+        "activity",
+        "routine"
+      ],
+      "follow": true,
+      "max_steps": 20,
+      "repeat": 1,
+      "questions": 500,
+      "answered": 500,
+      "answer_rate": 1.0,
+      "limit_reached": 0,
+      "forced": 0,
+      "unparsed": 0,
+      "lat_mean": 50.13,
+      "lat_median": 34.25,
+      "lat_max": 766.1,
+      "tools": 6.03,
+      "nodes": 29.21,
+      "in_tok_q": 20466,
+      "out_tok_q": 1615,
+      "in_tok": 10233168,
+      "out_tok": 807644,
+      "cached": 6651136,
+      "total_tok": 11040812,
+      "wall": 4313.16,
+      "cpu": 2589.94,
+      "rss": 1323.3,
+      "first_tool": {
+        "search_activities": 477,
+        "search_routines": 23
+      },
+      "answer_dist": {
+        "A": 86,
+        "B": 66,
+        "C": 81,
+        "D": 93,
+        "E": 69,
+        "F": 66,
+        "G": 9,
+        "H": 12,
+        "I": 9,
+        "J": 9
+      },
+      "null_answers": 0,
+      "error_answers": 0,
+      "has_gold": false
+    },
+    "routine_steps20_rep2": {
+      "ablation": "routine",
+      "channels": [
+        "activity",
+        "routine"
+      ],
+      "follow": true,
+      "max_steps": 20,
+      "repeat": 2,
+      "questions": 500,
+      "answered": 500,
+      "answer_rate": 1.0,
+      "limit_reached": 0,
+      "forced": 0,
+      "unparsed": 0,
+      "lat_mean": 30.86,
+      "lat_median": 24.2,
+      "lat_max": 353.5,
+      "tools": 5.99,
+      "nodes": 28.52,
+      "in_tok_q": 19965,
+      "out_tok_q": 1683,
+      "in_tok": 9982376,
+      "out_tok": 841323,
+      "cached": 6485248,
+      "total_tok": 10823699,
+      "wall": 0.0,
+      "cpu": 0.03,
+      "rss": 104.7,
+      "first_tool": {
+        "search_activities": 478,
+        "search_routines": 22
+      },
+      "answer_dist": {
+        "A": 78,
+        "B": 71,
+        "C": 76,
+        "D": 92,
+        "E": 70,
+        "F": 64,
+        "G": 15,
+        "H": 17,
+        "I": 8,
+        "J": 9
+      },
+      "null_answers": 0,
+      "error_answers": 0,
+      "has_gold": false
+    }
+  },
+  "determinism": {
+    "activity": {
+      "n": 500,
+      "flips": 124,
+      "flip_rate": 0.248,
+      "identical_evidence": 21,
+      "flip_given_identical_evidence": 5,
+      "flip_rate_given_identical_evidence": 0.2381,
+      "distribution_tvd": 0.032
+    },
+    "next": {
+      "n": 500,
+      "flips": 123,
+      "flip_rate": 0.246,
+      "identical_evidence": 16,
+      "flip_given_identical_evidence": 7,
+      "flip_rate_given_identical_evidence": 0.4375,
+      "distribution_tvd": 0.046
+    },
+    "habit": {
+      "n": 500,
+      "flips": 128,
+      "flip_rate": 0.256,
+      "identical_evidence": 22,
+      "flip_given_identical_evidence": 4,
+      "flip_rate_given_identical_evidence": 0.1818,
+      "distribution_tvd": 0.042
+    },
+    "routine": {
+      "n": 500,
+      "flips": 120,
+      "flip_rate": 0.24,
+      "identical_evidence": 16,
+      "flip_given_identical_evidence": 1,
+      "flip_rate_given_identical_evidence": 0.0625,
+      "distribution_tvd": 0.034
+    },
+    "full": {
+      "n": 500,
+      "flips": 139,
+      "flip_rate": 0.278,
+      "identical_evidence": 19,
+      "flip_given_identical_evidence": 5,
+      "flip_rate_given_identical_evidence": 0.2632,
+      "distribution_tvd": 0.034
+    }
+  },
+  "steps": {
+    "activity": {
+      "5": [
+        {
+          "run": "activity_steps05_rep1",
+          "limit_reached": 473,
+          "forced": 473,
+          "tools": 4.15,
+          "nodes": 21.32,
+          "in_tok_q": 9468,
+          "out_tok_q": 1417,
+          "lat_median": 16.3,
+          "total_tok": 5442403,
+          "null": 0
+        }
+      ],
+      "10": [
+        {
+          "run": "activity_steps10_rep1",
+          "limit_reached": 31,
+          "forced": 31,
+          "tools": 5.51,
+          "nodes": 25.22,
+          "in_tok_q": 15754,
+          "out_tok_q": 1333,
+          "lat_median": 17.85,
+          "total_tok": 8543822,
+          "null": 0
+        }
+      ],
+      "15": [
+        {
+          "run": "activity_steps15_rep1",
+          "limit_reached": 0,
+          "forced": 0,
+          "tools": 5.56,
+          "nodes": 25.11,
+          "in_tok_q": 17021,
+          "out_tok_q": 1395,
+          "lat_median": 19.5,
+          "total_tok": 9207646,
+          "null": 0
+        }
+      ],
+      "20": [
+        {
+          "run": "activity_steps20_rep1",
+          "limit_reached": 0,
+          "forced": 0,
+          "tools": 5.51,
+          "nodes": 25.09,
+          "in_tok_q": 16807,
+          "out_tok_q": 1323,
+          "lat_median": 27.9,
+          "total_tok": 9065159,
+          "null": 1
+        },
+        {
+          "run": "activity_steps20_rep2",
+          "limit_reached": 0,
+          "forced": 0,
+          "tools": 5.5,
+          "nodes": 25.23,
+          "in_tok_q": 16666,
+          "out_tok_q": 1318,
+          "lat_median": 25.55,
+          "total_tok": 8992149,
+          "null": 0
+        }
+      ]
+    },
+    "next": {
+      "5": [
+        {
+          "run": "next_steps05_rep1",
+          "limit_reached": 478,
+          "forced": 478,
+          "tools": 3.82,
+          "nodes": 19.98,
+          "in_tok_q": 9017,
+          "out_tok_q": 1416,
+          "lat_median": 17.2,
+          "total_tok": 5216580,
+          "null": 0
+        }
+      ],
+      "10": [
+        {
+          "run": "next_steps10_rep1",
+          "limit_reached": 117,
+          "forced": 117,
+          "tools": 5.73,
+          "nodes": 27.27,
+          "in_tok_q": 16118,
+          "out_tok_q": 1482,
+          "lat_median": 18.9,
+          "total_tok": 8799648,
+          "null": 0
+        }
+      ],
+      "15": [
+        {
+          "run": "next_steps15_rep1",
+          "limit_reached": 1,
+          "forced": 1,
+          "tools": 5.79,
+          "nodes": 26.58,
+          "in_tok_q": 17975,
+          "out_tok_q": 1547,
+          "lat_median": 21.4,
+          "total_tok": 9760802,
+          "null": 0
+        }
+      ],
+      "20": [
+        {
+          "run": "next_steps20_rep1",
+          "limit_reached": 0,
+          "forced": 0,
+          "tools": 5.73,
+          "nodes": 26.86,
+          "in_tok_q": 17618,
+          "out_tok_q": 1443,
+          "lat_median": 31.75,
+          "total_tok": 9530340,
+          "null": 0
+        },
+        {
+          "run": "next_steps20_rep2",
+          "limit_reached": 0,
+          "forced": 0,
+          "tools": 5.74,
+          "nodes": 26.78,
+          "in_tok_q": 17592,
+          "out_tok_q": 1500,
+          "lat_median": 24.7,
+          "total_tok": 9545947,
+          "null": 1
+        }
+      ]
+    },
+    "habit": {
+      "5": [
+        {
+          "run": "habit_steps05_rep1",
+          "limit_reached": 472,
+          "forced": 472,
+          "tools": 4.07,
+          "nodes": 21.04,
+          "in_tok_q": 10068,
+          "out_tok_q": 1463,
+          "lat_median": 15.5,
+          "total_tok": 5765537,
+          "null": 0
+        }
+      ],
+      "10": [
+        {
+          "run": "habit_steps10_rep1",
+          "limit_reached": 102,
+          "forced": 102,
+          "tools": 6.07,
+          "nodes": 28.83,
+          "in_tok_q": 18593,
+          "out_tok_q": 1643,
+          "lat_median": 20.1,
+          "total_tok": 10117960,
+          "null": 0
+        }
+      ],
+      "15": [
+        {
+          "run": "habit_steps15_rep1",
+          "limit_reached": 0,
+          "forced": 0,
+          "tools": 6.1,
+          "nodes": 28.24,
+          "in_tok_q": 20593,
+          "out_tok_q": 1650,
+          "lat_median": 23.9,
+          "total_tok": 11121480,
+          "null": 0
+        }
+      ],
+      "20": [
+        {
+          "run": "habit_steps20_rep1",
+          "limit_reached": 0,
+          "forced": 0,
+          "tools": 6.14,
+          "nodes": 28.8,
+          "in_tok_q": 21032,
+          "out_tok_q": 1564,
+          "lat_median": 33.75,
+          "total_tok": 11298268,
+          "null": 0
+        },
+        {
+          "run": "habit_steps20_rep2",
+          "limit_reached": 0,
+          "forced": 0,
+          "tools": 6.11,
+          "nodes": 28.69,
+          "in_tok_q": 21026,
+          "out_tok_q": 1670,
+          "lat_median": 25.5,
+          "total_tok": 11348077,
+          "null": 0
+        }
+      ]
+    },
+    "routine": {
+      "5": [
+        {
+          "run": "routine_steps05_rep1",
+          "limit_reached": 478,
+          "forced": 478,
+          "tools": 4.1,
+          "nodes": 21.63,
+          "in_tok_q": 10319,
+          "out_tok_q": 1526,
+          "lat_median": 16.5,
+          "total_tok": 5922527,
+          "null": 0
+        }
+      ],
+      "10": [
+        {
+          "run": "routine_steps10_rep1",
+          "limit_reached": 108,
+          "forced": 108,
+          "tools": 5.99,
+          "nodes": 28.75,
+          "in_tok_q": 18377,
+          "out_tok_q": 1610,
+          "lat_median": 20.55,
+          "total_tok": 9993270,
+          "null": 0
+        }
+      ],
+      "15": [
+        {
+          "run": "routine_steps15_rep1",
+          "limit_reached": 0,
+          "forced": 0,
+          "tools": 6.05,
+          "nodes": 28.81,
+          "in_tok_q": 20574,
+          "out_tok_q": 1646,
+          "lat_median": 23.8,
+          "total_tok": 11110082,
+          "null": 0
+        }
+      ],
+      "20": [
+        {
+          "run": "routine_steps20_rep1",
+          "limit_reached": 0,
+          "forced": 0,
+          "tools": 6.03,
+          "nodes": 29.21,
+          "in_tok_q": 20466,
+          "out_tok_q": 1615,
+          "lat_median": 34.25,
+          "total_tok": 11040812,
+          "null": 0
+        },
+        {
+          "run": "routine_steps20_rep2",
+          "limit_reached": 0,
+          "forced": 0,
+          "tools": 5.99,
+          "nodes": 28.52,
+          "in_tok_q": 19965,
+          "out_tok_q": 1683,
+          "lat_median": 24.2,
+          "total_tok": 10823699,
+          "null": 0
+        }
+      ]
+    },
+    "full": {
+      "5": [
+        {
+          "run": "full_steps05_rep1",
+          "limit_reached": 477,
+          "forced": 477,
+          "tools": 4.08,
+          "nodes": 21.4,
+          "in_tok_q": 10656,
+          "out_tok_q": 1494,
+          "lat_median": 16.7,
+          "total_tok": 6074887,
+          "null": 0
+        }
+      ],
+      "10": [
+        {
+          "run": "full_steps10_rep1",
+          "limit_reached": 106,
+          "forced": 106,
+          "tools": 6.02,
+          "nodes": 29.16,
+          "in_tok_q": 19189,
+          "out_tok_q": 1601,
+          "lat_median": 21.45,
+          "total_tok": 10394910,
+          "null": 0
+        }
+      ],
+      "15": [
+        {
+          "run": "full_steps15_rep1",
+          "limit_reached": 1,
+          "forced": 1,
+          "tools": 6.06,
+          "nodes": 29.12,
+          "in_tok_q": 21775,
+          "out_tok_q": 1666,
+          "lat_median": 24.5,
+          "total_tok": 11720409,
+          "null": 0
+        }
+      ],
+      "20": [
+        {
+          "run": "full_steps20_rep1",
+          "limit_reached": 0,
+          "forced": 0,
+          "tools": 6.09,
+          "nodes": 29.3,
+          "in_tok_q": 22177,
+          "out_tok_q": 1648,
+          "lat_median": 32.85,
+          "total_tok": 11912273,
+          "null": 2
+        },
+        {
+          "run": "full_steps20_rep2",
+          "limit_reached": 0,
+          "forced": 0,
+          "tools": 6.1,
+          "nodes": 29.0,
+          "in_tok_q": 21553,
+          "out_tok_q": 1696,
+          "lat_median": 23.9,
+          "total_tok": 11624755,
+          "null": 0
+        }
+      ]
+    }
+  },
+  "storage": {
+    "day1-2": {
+      "db_bytes": 12779520,
+      "index_activity_bytes": 11769546,
+      "index_habit_bytes": 82050,
+      "index_routine_bytes": 65658,
+      "storage_total_bytes": 24696841,
+      "storage_total_mb": 24.7
+    },
+    "day1-3": {
+      "db_bytes": 20996096,
+      "index_activity_bytes": 18982026,
+      "index_habit_bytes": 311538,
+      "index_routine_bytes": 327930,
+      "storage_total_bytes": 40617657,
+      "storage_total_mb": 40.62
+    },
+    "day1-4": {
+      "db_bytes": 28647424,
+      "index_activity_bytes": 25899450,
+      "index_habit_bytes": 393498,
+      "index_routine_bytes": 475458,
+      "storage_total_bytes": 55415897,
+      "storage_total_mb": 55.42
+    },
+    "day1-5": {
+      "db_bytes": 35348480,
+      "index_activity_bytes": 31980882,
+      "index_habit_bytes": 459066,
+      "index_routine_bytes": 622986,
+      "storage_total_bytes": 68411481,
+      "storage_total_mb": 68.41
+    },
+    "day1-6": {
+      "db_bytes": 42803200,
+      "index_activity_bytes": 38881914,
+      "index_habit_bytes": 491850,
+      "index_routine_bytes": 672162,
+      "storage_total_bytes": 82849193,
+      "storage_total_mb": 82.85
+    },
+    "day1-7": {
+      "db_bytes": 48054272,
+      "index_activity_bytes": 43619202,
+      "index_habit_bytes": 590202,
+      "index_routine_bytes": 754122,
+      "storage_total_bytes": 93017865,
+      "storage_total_mb": 93.02
+    }
+  },
+  "labels": {},
+  "vs_full": {
+    "activity": {
+      "n": 500,
+      "differs_from_full": 126,
+      "rate": 0.252
+    },
+    "next": {
+      "n": 500,
+      "differs_from_full": 125,
+      "rate": 0.25
+    },
+    "habit": {
+      "n": 500,
+      "differs_from_full": 118,
+      "rate": 0.236
+    },
+    "routine": {
+      "n": 500,
+      "differs_from_full": 122,
+      "rate": 0.244
+    }
+  },
+  "by_snapshot": {
+    "day1-2": 37,
+    "day1-3": 51,
+    "day1-4": 51,
+    "day1-5": 67,
+    "day1-6": 86,
+    "day1-7": 208
+  },
+  "by_query_type": {
+    "Activity Pattern": 50,
+    "Cumulative State Tracking": 100,
+    "Event Linking": 100,
+    "Event Ordering": 100,
+    "Spatial Preference": 50,
+    "Temporal Counting": 100
+  },
+  "by_query_type_detail": {
+    "Activity Pattern": {
+      "n": 50,
+      "tools_mean": 5.36,
+      "lat_median": 20.0,
+      "nodes_mean": 24.7
+    },
+    "Cumulative State Tracking": {
+      "n": 100,
+      "tools_mean": 6.3,
+      "lat_median": 30.8,
+      "nodes_mean": 30.8
+    },
+    "Event Linking": {
+      "n": 100,
+      "tools_mean": 5.88,
+      "lat_median": 38.6,
+      "nodes_mean": 31.1
+    },
+    "Event Ordering": {
+      "n": 100,
+      "tools_mean": 6.43,
+      "lat_median": 64.8,
+      "nodes_mean": 33.3
+    },
+    "Spatial Preference": {
+      "n": 50,
+      "tools_mean": 6.12,
+      "lat_median": 29.6,
+      "nodes_mean": 26.8
+    },
+    "Temporal Counting": {
+      "n": 100,
+      "tools_mean": 6.1,
+      "lat_median": 26.6,
+      "nodes_mean": 25.5
+    }
+  },
+  "totals": {
+    "runs_complete": 25,
+    "questions_total": 12496,
+    "input_tokens": 215198694,
+    "output_tokens": 19174748,
+    "cached_tokens": 130449152,
+    "total_tokens": 234373442,
+    "wall_hours": 16.7,
+    "cpu_hours": 14.22,
+    "peak_rss_mb": 1330.2
+  },
+  "construction": {
+    "day1-2": {
+      "snapshot": "day1-2",
+      "last_day": 2,
+      "input_files": 12,
+      "db": "data\\snapshots\\day1-2.db",
+      "index": "data\\snapshots\\day1-2.faiss",
+      "activities": 718,
+      "subsequences": 2752,
+      "habits": 5,
+      "routines": 4,
+      "wall_seconds": 200.72,
+      "cpu_seconds": 78.72,
+      "peak_rss_mb": 503.8,
+      "embedding_documents": 727,
+      "embedding_queries": 0,
+      "embedding_characters": 108710,
+      "input_tokens": 10914,
+      "output_tokens": 3149,
+      "cached_input_tokens": 2304,
+      "total_tokens": 14063,
+      "db_bytes": 12779520,
+      "index_activity_bytes": 11769546,
+      "index_habit_bytes": 82050,
+      "index_routine_bytes": 65658,
+      "storage_total_bytes": 24696841,
+      "storage_total_mb": 24.7,
+      "llm_token_details": {
+        "qwen4-max": {
+          "output_tokens": 3149,
+          "input_token_details": {
+            "cache_read": 2304
+          },
+          "output_token_details": {
+            "reasoning": 1717
+          },
+          "input_tokens": 10914,
+          "total_tokens": 14063
+        }
+      }
+    },
+    "day1-3": {
+      "snapshot": "day1-3",
+      "last_day": 3,
+      "input_files": 18,
+      "db": "data\\snapshots\\day1-3.db",
+      "index": "data\\snapshots\\day1-3.faiss",
+      "activities": 1158,
+      "subsequences": 4452,
+      "habits": 19,
+      "routines": 20,
+      "wall_seconds": 465.43,
+      "cpu_seconds": 165.28,
+      "peak_rss_mb": 497.2,
+      "embedding_documents": 479,
+      "embedding_queries": 0,
+      "embedding_characters": 94585,
+      "input_tokens": 60461,
+      "output_tokens": 12935,
+      "cached_input_tokens": 16640,
+      "total_tokens": 73396,
+      "db_bytes": 20996096,
+      "index_activity_bytes": 18982026,
+      "index_habit_bytes": 311538,
+      "index_routine_bytes": 327930,
+      "storage_total_bytes": 40617657,
+      "storage_total_mb": 40.62,
+      "llm_token_details": {
+        "qwen4-max": {
+          "output_tokens": 12935,
+          "input_token_details": {
+            "cache_read": 16640
+          },
+          "output_token_details": {
+            "reasoning": 6893
+          },
+          "input_tokens": 60461,
+          "total_tokens": 73396
+        }
+      }
+    },
+    "day1-4": {
+      "snapshot": "day1-4",
+      "last_day": 4,
+      "input_files": 24,
+      "db": "data\\snapshots\\day1-4.db",
+      "index": "data\\snapshots\\day1-4.faiss",
+      "activities": 1580,
+      "subsequences": 6080,
+      "habits": 24,
+      "routines": 29,
+      "wall_seconds": 726.18,
+      "cpu_seconds": 306.14,
+      "peak_rss_mb": 556.5,
+      "embedding_documents": 475,
+      "embedding_queries": 0,
+      "embedding_characters": 102722,
+      "input_tokens": 101563,
+      "output_tokens": 18268,
+      "cached_input_tokens": 46592,
+      "total_tokens": 119831,
+      "db_bytes": 28647424,
+      "index_activity_bytes": 25899450,
+      "index_habit_bytes": 393498,
+      "index_routine_bytes": 475458,
+      "storage_total_bytes": 55415897,
+      "storage_total_mb": 55.42,
+      "llm_token_details": {
+        "qwen4-max": {
+          "output_tokens": 18268,
+          "input_token_details": {
+            "cache_read": 46592
+          },
+          "output_token_details": {
+            "reasoning": 9534
+          },
+          "input_tokens": 101563,
+          "total_tokens": 119831
+        }
+      }
+    },
+    "day1-5": {
+      "snapshot": "day1-5",
+      "last_day": 5,
+      "input_files": 30,
+      "db": "data\\snapshots\\day1-5.db",
+      "index": "data\\snapshots\\day1-5.faiss",
+      "activities": 1951,
+      "subsequences": 7504,
+      "habits": 28,
+      "routines": 38,
+      "wall_seconds": 987.95,
+      "cpu_seconds": 459.48,
+      "peak_rss_mb": 598.3,
+      "embedding_documents": 437,
+      "embedding_queries": 0,
+      "embedding_characters": 107290,
+      "input_tokens": 126838,
+      "output_tokens": 25524,
+      "cached_input_tokens": 55040,
+      "total_tokens": 152362,
+      "db_bytes": 35348480,
+      "index_activity_bytes": 31980882,
+      "index_habit_bytes": 459066,
+      "index_routine_bytes": 622986,
+      "storage_total_bytes": 68411481,
+      "storage_total_mb": 68.41,
+      "llm_token_details": {
+        "qwen4-max": {
+          "output_tokens": 25524,
+          "input_token_details": {
+            "cache_read": 55040
+          },
+          "output_token_details": {
+            "reasoning": 14604
+          },
+          "input_tokens": 126838,
+          "total_tokens": 152362
+        }
+      }
+    },
+    "day1-6": {
+      "snapshot": "day1-6",
+      "last_day": 6,
+      "input_files": 36,
+      "db": "data\\snapshots\\day1-6.db",
+      "index": "data\\snapshots\\day1-6.faiss",
+      "activities": 2372,
+      "subsequences": 9128,
+      "habits": 30,
+      "routines": 41,
+      "wall_seconds": 1197.14,
+      "cpu_seconds": 637.45,
+      "peak_rss_mb": 648.2,
+      "embedding_documents": 492,
+      "embedding_queries": 0,
+      "embedding_characters": 119705,
+      "input_tokens": 137004,
+      "output_tokens": 27214,
+      "cached_input_tokens": 88832,
+      "total_tokens": 164218,
+      "db_bytes": 42803200,
+      "index_activity_bytes": 38881914,
+      "index_habit_bytes": 491850,
+      "index_routine_bytes": 672162,
+      "storage_total_bytes": 82849193,
+      "storage_total_mb": 82.85,
+      "llm_token_details": {
+        "qwen4-max": {
+          "output_tokens": 27214,
+          "input_token_details": {
+            "cache_read": 88832
+          },
+          "output_token_details": {
+            "reasoning": 15397
+          },
+          "input_tokens": 137004,
+          "total_tokens": 164218
+        }
+      }
+    },
+    "day1-7": {
+      "snapshot": "day1-7",
+      "last_day": 7,
+      "input_files": 42,
+      "db": "data\\snapshots\\day1-7.db",
+      "index": "data\\snapshots\\day1-7.faiss",
+      "activities": 2661,
+      "subsequences": 10224,
+      "habits": 36,
+      "routines": 46,
+      "wall_seconds": 1413.74,
+      "cpu_seconds": 805.91,
+      "peak_rss_mb": 687.4,
+      "embedding_documents": 371,
+      "embedding_queries": 0,
+      "embedding_characters": 106567,
+      "input_tokens": 152145,
+      "output_tokens": 30372,
+      "cached_input_tokens": 92160,
+      "total_tokens": 182517,
+      "db_bytes": 48054272,
+      "index_activity_bytes": 43619202,
+      "index_habit_bytes": 590202,
+      "index_routine_bytes": 754122,
+      "storage_total_bytes": 93017865,
+      "storage_total_mb": 93.02,
+      "llm_token_details": {
+        "qwen4-max": {
+          "output_tokens": 30372,
+          "input_token_details": {
+            "cache_read": 92160
+          },
+          "output_token_details": {
+            "reasoning": 17203
+          },
+          "input_tokens": 152145,
+          "total_tokens": 182517
+        }
+      }
+    }
+  },
+  "construction_totals": {
+    "wall_seconds": 4991.16,
+    "cpu_seconds": 2452.98,
+    "input_tokens": 588925,
+    "output_tokens": 117462,
+    "total_tokens": 706387,
+    "embedding_documents": 2981,
+    "embedding_characters": 639579,
+    "peak_rss_mb": 687.4
+  },
+  "leakage": {
+    "questions": 12500,
+    "ref_activity": 311456,
+    "ref_habit": 11413,
+    "ref_routine": 7099,
+    "activity_leaks": 0,
+    "profile_leaks": 0,
+    "snapshot_container_flags": 550,
+    "day1_offending_records": 0,
+    "profile_refs_shown": 18512,
+    "profile_text_post_cutoff": 4673,
+    "profile_text_same_day": 4673,
+    "post_cutoff_members": 32626
+  }
+}
