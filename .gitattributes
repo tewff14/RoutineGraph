@@ -1,0 +1,17 @@
+# Store text with LF in the repository; check it out in the platform's convention.
+* text=auto
+
+# Shell scripts must keep LF: a CRLF script fails on macOS and Linux, where the
+# extraction stage and the ablation sweeps are run.
+*.sh text eol=lf
+
+# Binaries must never be line-ending converted. Without this, core.autocrlf=true
+# rewrites bytes inside them on checkout and a fresh clone receives corrupt files.
+*.pdf binary
+*.png binary
+*.jpg binary
+*.zip binary
+*.docx binary
+*.db binary
+*.sqlite binary
+*.faiss binary
